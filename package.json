@@ -1,0 +1,23 @@
+{
+  "name": "is063-lc-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IS063 - Backend REST API & Database cho Hệ thống Quản lý Hồ sơ Mở L/C Nhập khẩu",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:reset": "node src/database/reset.js",
+    "test": "node tests/rbac-and-workflow.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "sql.js": "^1.12.0"
+  }
+}
